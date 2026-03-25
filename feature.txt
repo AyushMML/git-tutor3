@@ -1,1 +1,5 @@
-conflict 2
+<<<<<<< HEAD
+conflict 4
+=======
+conflict 4
+>>>>>>> conflict
